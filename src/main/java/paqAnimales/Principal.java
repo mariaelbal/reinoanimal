@@ -1,7 +1,15 @@
 package paqAnimales;
 
+/**
+ * Clase principal del programa.
+ */
 public class Principal {
 
+    /**
+     * Método principal del programa.
+     *
+     * @param args argumentos de la línea de comandos
+     */
     public static void main(String[] args) {
 
 /*
