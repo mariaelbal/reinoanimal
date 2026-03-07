@@ -9,6 +9,10 @@ public class Mamifero extends Animal {
 
     @Override
     void relacionar(Animal m) {
-        System.out.println("Con el mamifero: " + m.nombre);
+        System.out.println("Con el mamifero: " + m.getNombre());
+    }
+
+    public Mamifero(String nombre) {
+        super(nombre);
     }
 }

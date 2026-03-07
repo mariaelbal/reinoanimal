@@ -2,7 +2,9 @@ package paqAnimales;
 
 public class Animal {
 
-    String nombre;
+    private String nombre;
+
+
 
     void comer() {
         System.out.println("Necesita comer diarimente para sobrevivir");
@@ -17,6 +19,23 @@ public class Animal {
     }
 
     void relacionar(Animal a) {
-        System.out.println("Con el animal: " + a.nombre);
+        System.out.println("Con el animal: " + a.getNombre());
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    @Override
+    public String toString() {
+        return nombre;
+    }
+
+    public Animal(String nombre) {
+        this.nombre = nombre;
     }
 }

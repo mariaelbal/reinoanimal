@@ -17,11 +17,9 @@ public class Perro extends Mamifero {
 
     @Override
     void relacionar(Animal p) {
-        System.out.println("Con el perro: " + p.nombre);
+        System.out.println("Con el perro: " + p.getNombre());
     }
-
-    String ToString() {
-        return this.nombre;
+    public Perro(String nombre) {
+        super(nombre);
     }
-
 }
