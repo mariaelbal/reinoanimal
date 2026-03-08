@@ -1,7 +1,15 @@
-package paqAnimales;
+package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase principal que contiene el punto de entrada
+ * Se encarga de instanciar objetos y demostrar el polimorfismo
+ */
 public class Principal {
 
+    /**
+     * Método principal que ejecuta la tarea
+     * @param args argumentos en la linea de comandos
+     */
     public static void main(String[] args) {
 
 /*
@@ -15,26 +23,26 @@ Esquema de clases de reino-animal
           Perro          Gato
 */
 
+        /** Nombres cambiados a mano según mi preferencia*/
+        Animal animal = new Animal("iguana");
 
-        Animal ani = new Animal();
+        Mamifero mamifero = new Mamifero("lobo");
 
-        Mamifero mami = new Mamifero();
+        Perro toby = new Perro("cayde");
 
-        Perro toby = new Perro();
-
-        Gato isidoro = new Gato();
+        Gato isidoro = new Gato("randy");
         isidoro.pelos = 4;
 
-        ani = isidoro;
+        animal = isidoro;
 
         Gato g;
-        g = (Gato) ani;
+        g = (Gato) animal;
         System.out.println("pelos de gato: " + g.pelos);
 
         Animal array[] = new Animal[4];
 
-        array[0] = ani;
-        array[1] = mami;
+        array[0] = animal;
+        array[1] = mamifero;
         array[2] = toby;
         array[3] = isidoro;
 
